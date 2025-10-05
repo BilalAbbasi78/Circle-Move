@@ -1,0 +1,46 @@
+
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 250px;
+
+}
+
+
+div {
+    height: 200px;
+    width: 200px;
+    border: 2px solid blue;
+    border-radius: 50%;
+    background-color: blue;
+
+
+
+}
+
+div:hover {
+    /* transform: translateZ(300px) */
+    /* transition: 2s; */
+}
+
+div:hover {
+    transform: translate(500px);
+    transition:4s;
+    transition-property: ;
+
+}
+
+
+button {
+    height: 35px;
+    width: 100px;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 4px;
+    color: white;
+    margin-top: 300px;
+    margin-right: 50px;
+}

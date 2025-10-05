@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Circle to Square on Button Click</title>
+</head>
+
+<body style="display: flex;
+/* flex-wrap: wrap; */
+justify-content: center; 
+align-items: center; background-color: rgb(164, 158, 158);">
+
+    <div id="container" style="
+         position: relative;
+         width: 800px;
+         height: 600px;
+         
+         margin-bottom: 20px;
+         border-radius: 4px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+       " onmousemove="handleMouseMove(event)" onmouseleave="handleMouseLeave(event)">
+
+        <div id="shape" style="
+           position: absolute;
+           width: 200px;
+           height: 200px;
+           background-color :rgb(34, 34, 93);
+           border-radius: 50%;
+           top: calc(50% - 15px);
+           left: calc(50% - 15px);
+           align-items: center;
+           justify-content: center;
+           
+           transition: left 2s, border-radius 1s;
+         ">
+        </div>
+    </div>
+
+    <button
+        style="width: 100px; height: 40px; background-color: rgb(0, 0, 9);color: white; border-radius: 7px; border: 2px solid rgb(0, 0, 10);;"
+        onclick="transformShape()">CLICK ME</button>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
